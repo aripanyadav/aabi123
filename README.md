@@ -5,7 +5,7 @@
 
 ## 🚀 About Me
 
-I'm a passionate **UI/UX Designer**, **Web Developer**, and **Graphic Designer**.  
+I'm a passionate **UI/UX Designer**, **Web Developer**.  
 Currently diving deep into **Data Science & AI** to build smarter, more impactful digital products.
 
 - 🎯 Looking for **freelance projects** and **job opportunities**
@@ -33,7 +33,6 @@ Currently diving deep into **Data Science & AI** to build smarter, more impactfu
 | Project | Description | Tech Used |
 |--------|-------------|-----------|
 | 🎨 UI/UX Design Project | 
-| 🖼️ Graphics Design Work |
 | 🌐 Portfolio Website | My personal portfolio | HTML, CSS, JS |
 
 > 💬 *More projects coming soon — currently building!*
